@@ -13,3 +13,9 @@ cargo run
 - `Esc`: quit
 
 The game uses [Macroquad](https://macroquad.rs/) as its only direct dependency for the window, drawing, and keyboard input.
+
+## Screenshots
+
+![Ping Pong gameplay](screenshots/ping-pong-gameplay.png)
+
+![Ping Pong victory screen](screenshots/ping-pong-victory.png)

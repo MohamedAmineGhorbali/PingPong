@@ -71,10 +71,10 @@ impl Game {
         }
 
         if self.ball.x < 0.0 {
-            self.player_score += 1;
+            self.cpu_score += 1;
             self.reset_ball(1.0);
         } else if self.ball.x > WIDTH {
-            self.cpu_score += 1;
+            self.player_score += 1;
             self.reset_ball(-1.0);
         }
         self.finished = self.player_score >= WINNING_SCORE || self.cpu_score >= WINNING_SCORE;
